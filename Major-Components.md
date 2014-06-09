@@ -1,4 +1,5 @@
 ## Contract Services
+
 *** Report costs for physical resources.
 *** Cost Estimates.
 * Database Administrators
@@ -11,7 +12,9 @@
 * Track dependencies
 ** Direct links from one database/application to another.
 ** (future) Processes, for example data feeds, which rely on a database being available.
+
 ## Fiscal Administrators
+
 * (future) Cross-reference contracts with physical resources.
 * (future) Track annual contract maintenance renewals and cross reference with physical resources.
 * (future) Track contract details required for technical staff to acquire vendor support.
