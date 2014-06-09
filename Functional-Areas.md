@@ -1,6 +1,6 @@
 DCmd is organized into the following functional areas:
 
-### System Administrators
+### System Administration
 
 * Determine the impact of a planned server outage on applications and services and who to contact for coordination or notification.  (e.g., be able to determine what applications are tied to a host, and who to contact in regards to the application.)
 * (future) Track and report utilization of physical resources as collections of virtual resources.
@@ -10,7 +10,7 @@ DCmd is organized into the following functional areas:
 * Ability to determine the primary contact for an application.
 * Ability to determine whether a host is a virtual server, or if it sits directly on top of hardware:
 
-### Database Administrators
+### Database Administration
 
 * Determine which physical server resources (cpu, ram, disk) support which applications.
 * Determine who to contact for coordinating planned database outages (see 6f).
@@ -20,13 +20,7 @@ DCmd is organized into the following functional areas:
 * (future) Report software versions (MySQL, Oracle, SQL Server) and EOSL dates.
 * Track dependencies.
 
-### Fiscal Administrators
-
-* (future) Cross-reference contracts with physical resources.
-* (future) Track annual contract maintenance renewals and cross reference with physical resources.
-* (future) Track contract details required for technical staff to acquire vendor support.
-
-### Operations Staff
+### Operations and Data Center Management
 
 * Determine which physical resources support which applications and who to contact for coordination or notification.
 * Report location and rack utilization for physical resources.
@@ -41,9 +35,12 @@ DCmd is organized into the following functional areas:
 * (future) Report EOSL schedules for physical resources for equipment replacement planning and budgeting.
 * (future) Track and report equipment maintenance schedules for ensuring business continuity and budgeting.
 
-### Contract Management
+### Fiscal Administration
 
 * (future) Report annual costs for new hardware purchases.
 * (future) Report annual costs for new software purchases.
 * (future) Report annual costs for hardware maintenance maintenance and support.
 * (future) Report annual costs for software maintenance maintenance and support.
+* (future) Cross-reference contracts with physical resources.
+* (future) Track annual contract maintenance renewals and cross reference with physical resources.
+* (future) Track contract details required for technical staff to acquire vendor support.
