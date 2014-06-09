@@ -1,7 +1,7 @@
 ## Contract Services
 
-*** Report costs for physical resources.
-*** Cost Estimates.
+* Report costs for physical resources.
+* Cost Estimates.
 * Database Administrators
 * Determine which physical server resources (cpu, ram, disk) support which applications.
 * Determine who to contact for coordinating planned database outages (see 6f).
@@ -18,7 +18,9 @@
 * (future) Cross-reference contracts with physical resources.
 * (future) Track annual contract maintenance renewals and cross reference with physical resources.
 * (future) Track contract details required for technical staff to acquire vendor support.
+
 ## Operations Staff
+
 * Determine which physical resources support which applications and who to contact for coordination or notification (streamline elogging).
 * Report location and rack utilization for physical resources.
 * Provide information to be used for migrating assets to the new IT Building's UH Data Center.
@@ -30,7 +32,9 @@
 * (future) Track and report equipment maintenance schedules for ensuring business continuity and budgeting.
 * Provide tools that help facilitate staff turnover.  When someone leaves a supervisor should be able to list every support role and each object supported and be able to reassign to another person.
 * Applications broken into Services that they provide.  If an application is down it is possible to elog the functions that are currently unavailable.
+
 ## System Administrators
+
 * Determine the impact of a planned server outage on applications and services and who to contact for coordination or notification.  (i.e., be able to determine what applications are tied to a host, and who to contact in regards to the application.)
 * (future) Track and report utilization of physical resources as collections of virtual resources.
 ** Requires integration with the VMware API; currently this task is queued for v1.3.
