@@ -2,9 +2,11 @@ DCmd is organized into the following functional areas.
 
 ## Contract Services
 
-* Report costs for physical resources.
-* Cost Estimates.
-* Database Administrators
+* (future) Report costs for physical resources.
+* (future) Cost Estimates.
+
+## Database Administrators
+
 * Determine which physical server resources (cpu, ram, disk) support which applications.
 * Determine who to contact for coordinating planned database outages (see 6f).
 * Look up primary, secondary, tertiary database admin assigned to an application (see 6e).
