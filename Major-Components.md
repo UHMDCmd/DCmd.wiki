@@ -10,6 +10,7 @@
 * (future) Report disk resource availability and allocations as needed for capacity planning.
 * (future) Report SW versions (MySQL, Oracle, SQL Server) and EOSL dates.
 * Track dependencies
+
 ** Direct links from one database/application to another.
 ** (future) Processes, for example data feeds, which rely on a database being available.
 
@@ -26,7 +27,9 @@
 * Provide information to be used for migrating assets to the new IT Building's UH Data Center.
 * (future) Report power consumption per rack.
 * (future) Report who has access to a specific rack, especially for the colo.
+
 ## ITS Project Leads
+
 * (future) Report high level resource utilization for capacity planning and budgeting.
 * (future) Report EOSL schedules for physical resources for equipment replacement planning and budgeting.
 * (future) Track and report equipment maintenance schedules for ensuring business continuity and budgeting.
@@ -40,9 +43,12 @@
 ** Requires integration with the VMware API; currently this task is queued for v1.3.
 * (future) Ability to determine the vendor support contact information for the hardware or software (e.g., able to enter in a serial number of a piece of hardware, and be provided with the maintenance support information like phone numbers, or website, hours of coverage, etc).
 * (future) DCmd should standardize the Service Notes used in Icinga which must currently be replicated across each service and ends up stale due to staff turnover and team changes.
+
 ** Info include: contact times, Service Information, Service Impacts, Contact List info (Name, Email, Phone, Mobile, Hours, Comments).
+
 * Ability to determine the primary SA for a host.
 * Ability to determine the primary contact for an application.
 * Ability to determine whether a host is a virtual server, or if it sits directly on top of hardware:
+
 ** (future) For Solaris, be able to determine if it is a non-global zone (and what global zone it resides on), or if it is a global zone (and what hardware it resides on).
 ** For Windows and RHEL, be able to distinguish whether the host is a VM or is directly on hardware.
