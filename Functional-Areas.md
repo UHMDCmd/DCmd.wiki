@@ -1,13 +1,5 @@
 DCmd is organized into the following functional areas:
 
-### Contract Services
-
-* (future) Report annual costs for new hardware purchases.
-* (future) Report annual costs for new software purchases.
-* (future) Report annual costs for hardware maintenance maintenance and support.
-* (future) Report annual costs for software maintenance maintenance and support.
-* (future) Support capacity planning and budgeting projections.
-
 ### System Administrators
 
 * Determine the impact of a planned server outage on applications and services and who to contact for coordination or notification.  (e.g., be able to determine what applications are tied to a host, and who to contact in regards to the application.)
@@ -41,10 +33,17 @@ DCmd is organized into the following functional areas:
 * (future) Report power consumption per rack.
 * (future) Report who has access to a specific rack.
 
-### ITS Project Leads
+### IT Project Management
 
+* Provide tools that help facilitate staff turnover.  When someone leaves a supervisor should be able to list every support role and each object supported and be able to reassign to another person.
+* Applications broken down into the Services that they provide. 
 * (future) Report high level resource utilization for capacity planning and budgeting.
 * (future) Report EOSL schedules for physical resources for equipment replacement planning and budgeting.
 * (future) Track and report equipment maintenance schedules for ensuring business continuity and budgeting.
-* Provide tools that help facilitate staff turnover.  When someone leaves a supervisor should be able to list every support role and each object supported and be able to reassign to another person.
-* Applications broken down into the Services that they provide. 
+
+### Contract Management
+
+* (future) Report annual costs for new hardware purchases.
+* (future) Report annual costs for new software purchases.
+* (future) Report annual costs for hardware maintenance maintenance and support.
+* (future) Report annual costs for software maintenance maintenance and support.
