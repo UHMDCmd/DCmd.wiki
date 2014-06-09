@@ -1,6 +1,6 @@
-DCmd is organized into the following functional areas.
+DCmd is organized into the following functional areas:
 
-## Contract Services
+### Contract Services
 
 * (future) Report annual costs for new hardware purchases.
 * (future) Report annual costs for new software purchases.
@@ -8,7 +8,7 @@ DCmd is organized into the following functional areas.
 * (future) Report annual costs for software maintenance maintenance and support.
 * (future) Support capacity planning and budgeting projections.
 
-## Database Administrators
+### Database Administrators
 
 * Determine which physical server resources (cpu, ram, disk) support which applications.
 * Determine who to contact for coordinating planned database outages (see 6f).
@@ -18,20 +18,20 @@ DCmd is organized into the following functional areas.
 * (future) Report software versions (MySQL, Oracle, SQL Server) and EOSL dates.
 * Track dependencies.
 
-## Fiscal Administrators
+### Fiscal Administrators
 
 * (future) Cross-reference contracts with physical resources.
 * (future) Track annual contract maintenance renewals and cross reference with physical resources.
 * (future) Track contract details required for technical staff to acquire vendor support.
 
-## Operations Staff
+### Operations Staff
 
 * Determine which physical resources support which applications and who to contact for coordination or notification.
 * Report location and rack utilization for physical resources.
 * (future) Report power consumption per rack.
 * (future) Report who has access to a specific rack.
 
-## ITS Project Leads
+### ITS Project Leads
 
 * (future) Report high level resource utilization for capacity planning and budgeting.
 * (future) Report EOSL schedules for physical resources for equipment replacement planning and budgeting.
@@ -39,7 +39,7 @@ DCmd is organized into the following functional areas.
 * Provide tools that help facilitate staff turnover.  When someone leaves a supervisor should be able to list every support role and each object supported and be able to reassign to another person.
 * Applications broken down into the Services that they provide. 
 
-## System Administrators
+### System Administrators
 
 * Determine the impact of a planned server outage on applications and services and who to contact for coordination or notification.  (e.g., be able to determine what applications are tied to a host, and who to contact in regards to the application.)
 * (future) Track and report utilization of physical resources as collections of virtual resources.
