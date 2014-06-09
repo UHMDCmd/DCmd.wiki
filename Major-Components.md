@@ -10,9 +10,8 @@
 * (future) Report disk resource availability and allocations as needed for capacity planning.
 * (future) Report SW versions (MySQL, Oracle, SQL Server) and EOSL dates.
 * Track dependencies
-
-** Direct links from one database/application to another.
-** (future) Processes, for example data feeds, which rely on a database being available.
+* * Direct links from one database/application to another.
+* * (future) Processes, for example data feeds, which rely on a database being available.
 
 ## Fiscal Administrators
 
@@ -22,11 +21,11 @@
 
 ## Operations Staff
 
-* Determine which physical resources support which applications and who to contact for coordination or notification (streamline elogging).
+* Determine which physical resources support which applications and who to contact for coordination or notification.
 * Report location and rack utilization for physical resources.
 * Provide information to be used for migrating assets to the new IT Building's UH Data Center.
 * (future) Report power consumption per rack.
-* (future) Report who has access to a specific rack, especially for the colo.
+* (future) Report who has access to a specific rack.
 
 ## ITS Project Leads
 
