@@ -1,17 +1,16 @@
-# Functional Elements
 ## Contract Services
-##* Report costs for physical resources.
-##* Cost Estimates.
-## Database Administrators
-##* Determine which physical server resources (cpu, ram, disk) support which applications.
-##* Determine who to contact for coordinating planned database outages (see 6f).
-##* Look up primary, secondary, tertiary DBA assigned to an application (see 6e).
-##* (future) Gather application growth metrics (disk usage, table row counts, user counts, etc.).
-##* (future) Report disk resource availability and allocations as needed for capacity planning.
-##* (future) Report SW versions (MySQL, Oracle, SQL Server) and EOSL dates.
-##* Track dependencies
-##** Direct links from one database/application to another.
-##** (future) Processes, for example data feeds, which rely on a database being available.
+* Report costs for physical resources.
+* Cost Estimates.
+* Database Administrators
+* Determine which physical server resources (cpu, ram, disk) support which applications.
+* Determine who to contact for coordinating planned database outages (see 6f).
+* Look up primary, secondary, tertiary DBA assigned to an application (see 6e).
+* (future) Gather application growth metrics (disk usage, table row counts, user counts, etc.).
+* (future) Report disk resource availability and allocations as needed for capacity planning.
+* (future) Report SW versions (MySQL, Oracle, SQL Server) and EOSL dates.
+* Track dependencies
+** Direct links from one database/application to another.
+** (future) Processes, for example data feeds, which rely on a database being available.
 ## Fiscal Administrators
 * (future) Cross-reference contracts with physical resources.
 * (future) Track annual contract maintenance renewals and cross reference with physical resources.
