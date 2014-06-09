@@ -1,6 +1,6 @@
 ## Contract Services
-* Report costs for physical resources.
-* Cost Estimates.
+*** Report costs for physical resources.
+*** Cost Estimates.
 * Database Administrators
 * Determine which physical server resources (cpu, ram, disk) support which applications.
 * Determine who to contact for coordinating planned database outages (see 6f).
