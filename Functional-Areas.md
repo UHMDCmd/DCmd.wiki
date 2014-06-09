@@ -2,8 +2,11 @@ DCmd is organized into the following functional areas.
 
 ## Contract Services
 
-* (future) Report costs for physical resources.
-* (future) Cost Estimates.
+* (future) Report annual costs for new hardware purchases.
+* (future) Report annual costs for new software purchases.
+* (future) Report annual costs for hardware maintenance maintenance and support.
+* (future) Report annual costs for software maintenance maintenance and support.
+* (future) Support capacity planning and budgeting projections.
 
 ## Database Administrators
 
