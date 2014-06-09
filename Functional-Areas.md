@@ -1,3 +1,5 @@
+DCmd is organized into the following functional areas.
+
 ## Contract Services
 
 * Report costs for physical resources.
