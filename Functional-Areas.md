@@ -3,22 +3,22 @@ DCmd is organized into the following functional areas:
 ### System Administration
 
 * Determine the impact of a planned server outage on applications and services and who to contact for coordination or notification.  (e.g., be able to determine what applications are tied to a host, and who to contact in regards to the application.)
-* (future) Track and report utilization of physical resources as collections of virtual resources.
-* (future) Ability to determine the vendor support contact information for the hardware or software (e.g., able to enter in a serial number of a piece of hardware, and be provided with the maintenance support information like phone numbers, or website, hours of coverage, etc).
-* (future) DCmd should standardize the Service Notes used in Icinga which must currently be replicated across each service and ends up stale due to staff turnover and team changes.
 * Ability to determine the primary system admin for a host.
 * Ability to determine the primary contact for an application.
 * Ability to determine whether a host is a virtual server, or if it sits directly on top of hardware:
+* (future) Track and report utilization of physical resources as collections of virtual resources.
+* (future) Ability to determine the vendor support contact information for the hardware or software (e.g., able to enter in a serial number of a piece of hardware, and be provided with the maintenance support information like phone numbers, or website, hours of coverage, etc).
+* (future) DCmd should standardize the Service Notes used in Icinga which must currently be replicated across each service and ends up stale due to staff turnover and team changes.
 
 ### Database Administration
 
-* Determine which physical server resources (cpu, ram, disk) support which applications.
-* Determine who to contact for coordinating planned database outages (see 6f).
-* Look up primary, secondary, tertiary database admin assigned to an application (see 6e).
+* Determine which physical server resources (CPU, RAM, disk) support which applications.
+* Determine who to contact for coordinating planned database outages.
+* Look up primary, secondary, tertiary database admin assigned to an application.
+* Track dependencies.
 * (future) Gather application growth metrics (disk usage, table row counts, user counts, etc.).
 * (future) Report disk resource availability and allocations as needed for capacity planning.
 * (future) Report software versions (MySQL, Oracle, SQL Server) and EOSL dates.
-* Track dependencies.
 
 ### Operations Management
 
