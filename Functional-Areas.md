@@ -20,7 +20,7 @@ DCmd is organized into the following functional areas:
 * (future) Report software versions (MySQL, Oracle, SQL Server) and EOSL dates.
 * Track dependencies.
 
-### Operations and Data Center Management
+### Operations Management
 
 * Determine which physical resources support which applications and who to contact for coordination or notification.
 * Report location and rack utilization for physical resources.
