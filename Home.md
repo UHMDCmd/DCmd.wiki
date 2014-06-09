@@ -15,7 +15,7 @@ This DCIM solution provides IT staff with information required to:
 
 # Documentation
 
-* Major Components
+* [Functional Areas](https://github.com/UHMDCmd/DCmd/wiki/Functional-Areas)
 * Optional Integration Points
 
 # Contributing
