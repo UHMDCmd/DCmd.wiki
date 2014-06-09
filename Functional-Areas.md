@@ -8,6 +8,16 @@ DCmd is organized into the following functional areas:
 * (future) Report annual costs for software maintenance maintenance and support.
 * (future) Support capacity planning and budgeting projections.
 
+### System Administrators
+
+* Determine the impact of a planned server outage on applications and services and who to contact for coordination or notification.  (e.g., be able to determine what applications are tied to a host, and who to contact in regards to the application.)
+* (future) Track and report utilization of physical resources as collections of virtual resources.
+* (future) Ability to determine the vendor support contact information for the hardware or software (e.g., able to enter in a serial number of a piece of hardware, and be provided with the maintenance support information like phone numbers, or website, hours of coverage, etc).
+* (future) DCmd should standardize the Service Notes used in Icinga which must currently be replicated across each service and ends up stale due to staff turnover and team changes.
+* Ability to determine the primary system admin for a host.
+* Ability to determine the primary contact for an application.
+* Ability to determine whether a host is a virtual server, or if it sits directly on top of hardware:
+
 ### Database Administrators
 
 * Determine which physical server resources (cpu, ram, disk) support which applications.
@@ -38,13 +48,3 @@ DCmd is organized into the following functional areas:
 * (future) Track and report equipment maintenance schedules for ensuring business continuity and budgeting.
 * Provide tools that help facilitate staff turnover.  When someone leaves a supervisor should be able to list every support role and each object supported and be able to reassign to another person.
 * Applications broken down into the Services that they provide. 
-
-### System Administrators
-
-* Determine the impact of a planned server outage on applications and services and who to contact for coordination or notification.  (e.g., be able to determine what applications are tied to a host, and who to contact in regards to the application.)
-* (future) Track and report utilization of physical resources as collections of virtual resources.
-* (future) Ability to determine the vendor support contact information for the hardware or software (e.g., able to enter in a serial number of a piece of hardware, and be provided with the maintenance support information like phone numbers, or website, hours of coverage, etc).
-* (future) DCmd should standardize the Service Notes used in Icinga which must currently be replicated across each service and ends up stale due to staff turnover and team changes.
-* Ability to determine the primary system admin for a host.
-* Ability to determine the primary contact for an application.
-* Ability to determine whether a host is a virtual server, or if it sits directly on top of hardware:
