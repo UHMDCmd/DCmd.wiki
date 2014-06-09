@@ -9,6 +9,8 @@ This DCIM solution provides IT staff with information required to:
 * streamline capacity planning for physical resources such as CPU, RAM and disk and so ensure effective planning for the continued growth of our infrastructure;
 * streamline related fiscal operations and to ensure that maintenance contracts do not lapse and that budget projects are easily prepared.
 
+DCmd functionally compliments rather than competes with the OpenDCIM project.
+
 # Requirements
 
 # Installation
