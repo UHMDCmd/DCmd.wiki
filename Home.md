@@ -10,14 +10,3 @@ This DCIM solution provides IT staff with information required to:
 * streamline related fiscal operations and to ensure that maintenance contracts do not lapse and that budget projects are easily prepared.
 
 DCmd functionally compliments rather than competes with the OpenDCIM project.
-
-# Requirements
-
-# Installation
-
-# Documentation
-
-* [Functional Areas](https://github.com/UHMDCmd/DCmd/wiki/Functional-Areas)
-* Optional Integration Points
-
-# Contributing
